@@ -1,0 +1,35 @@
+2026-08-03 12:55:44
+                    INFO 
+                    utils.MobileActions
+                    -
+                    MobileActions initialized
+2026-08-03 12:55:44
+                    INFO 
+                    utils.MobileActions
+                    -
+                    Clicking element : AppiumBy.accessibilityId: Chrome
+2026-08-03 12:55:44
+                    INFO 
+                    utils.MobileActions
+                    -
+                    Element clicked successfully : AppiumBy.accessibilityId: Chrome
+2026-08-03 12:55:45
+                    INFO 
+                    utils.VerificationUtils
+                    -
+                    Expected Package : com.google.android.apps.nexuslauncher
+2026-08-03 12:55:45
+                    INFO 
+                    utils.VerificationUtils
+                    -
+                    Actual Package : com.google.android.apps.nexuslauncher
+2026-08-03 12:55:45
+                    INFO 
+                    utils.VerificationUtils
+                    -
+                    Current Activity : com.google.android.apps.chrome.Main
+2026-08-03 12:55:45
+                    INFO 
+                    utils.VerificationUtils
+                    -
+                    Application verification passed
