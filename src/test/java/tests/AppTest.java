@@ -12,7 +12,7 @@ public class AppTest extends BaseTest {
     @Test
     public void verifyChromeLaunch() {
         pages.appTestingPage().openChrome();
-        // pages.appTestingPage().APIDemoApp();
+        pages.appTestingPage().APIDemoApp();
     }
 
     @Test
